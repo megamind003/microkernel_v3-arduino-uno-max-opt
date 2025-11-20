@@ -1,0 +1,9 @@
+*.o
+*.elf
+*.hex
+
+checkpoint.*
+README.md
+*.map
+out.txt
+riassunto.md

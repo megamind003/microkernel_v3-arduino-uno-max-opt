@@ -1,0 +1,11 @@
+casi limite (es. MAX_PROCESSI=0) non gestiti esplicitamente, che fanno partire il kernel in uno stato invalido.
+
+Mancata recovery da errori gravi su thread null, rischio di blocchi non rilevati. (v ain th idle)
+
+Semafori e mutex base funzionano, ma la coda FIFO non previene starvation tra thread ad alta priorità.
+
+Priority inheritance implementata solo in modo parziale e non supporta situazioni ricorsive.
+
+Le soglie (DIM_STACK_FRAME+8) sono fisse e possono generare falsi positivi su stack molto piccoli.
+
+

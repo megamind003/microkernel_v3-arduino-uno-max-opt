@@ -1,0 +1,82 @@
+# Test:        slab_buf
+# Modifiche:   SLAB_BUF_ABILITATO=1 SLAB_STACK_ABILITATO=0
+# Timestamp:   2025-05-21 12:23:03
+
+## Size & Memory Usage
+make: Entering directory '/home/boss/Documents/progetto_sis_op'
+avr-size --mcu=atmega328p -C firmware.elf
+AVR Memory Usage
+----------------
+Device: atmega328p
+
+Program:   14422 bytes (44.0% Full)
+(.text + .data + .bootloader)
+
+Data:        484 bytes (23.6% Full)
+(.data + .bss + .noinit)
+
+
+Checking memory usage...
+BSS section size: 445 bytes
+Data section size: 38 bytes
+Text section size: 14384 bytes
+Total RAM usage: 483 bytes of 2048 bytes (ATmega328P)
+make: Leaving directory '/home/boss/Documents/progetto_sis_op'
+
+## Serial Log (durata 20s @ 9600 baud)
+(inizio cattura tra 3s…)
+
+
+MicroKernel v3.0 - Creazione Processi Dinamici
+[SLAB] Inizializzati 6 buffer di 16 byte
+[INIT] Allocatore slab buffer
+[INT] Timer1 inizializzato
+[INT] Watchdog inizializzato
+[INT] Interruzioni esterne inizializzate
+[STACK] Monitor inizializzato
+[PROF] Sistema inizializzato
+[INIT] Scheduler
+[INIT] Sottosistema thread
+[INIT] Gestione energetica
+[SEM] Init: 0
+[SEM] Init: 0
+[INIT] Sem=0
+[INIT] Creazione processi e thread...
+[PROC] Creato PID=1 prio=0
+[THR] Impossibile creare thread
+[THR] Impossibile creare thread
+[THR] Impossibile creare thread
+[THR] Impossibile creare thread
+[PROC] Creato PID=2 prio=0
+[THR] Impossibile creare thread
+[THR] Impossibil
+[S] Sistema inattivoe creare thread
+[THR] Impossibile creare thread
+[THR] Impossibile creare thread
+[ERRORE] Nessun thread iniziale disponibile!
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[STACK] Rapporto utilizzo:
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[STACK] Rapporto utilizzo:
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[PROF] Report al tick 50
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[STACK] Rapporto utilizzo:
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[STACK] Rapporto utilizzo:
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[WDT] Tick watchdog
+[WDT] Tick watchdog

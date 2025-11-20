@@ -1,0 +1,85 @@
+# Test:        real_time
+# Modifiche:   TICK_MS=50 MAX_PRIORITA=3 PROFILING_ABILITATO=1 MAILBOX_ABILITATA=1
+# Timestamp:   2025-05-21 12:38:33
+
+## Size & Memory Usage
+make: Entering directory '/home/boss/Documents/progetto_sis_op'
+avr-size --mcu=atmega328p -C firmware.elf
+AVR Memory Usage
+----------------
+Device: atmega328p
+
+Program:   17668 bytes (53.9% Full)
+(.text + .data + .bootloader)
+
+Data:       1121 bytes (54.7% Full)
+(.data + .bss + .noinit)
+
+
+Checking memory usage...
+BSS section size: 1078 bytes
+Data section size: 42 bytes
+Text section size: 17626 bytes
+Total RAM usage: 1120 bytes of 2048 bytes (ATmega328P)
+make: Leaving directory '/home/boss/Documents/progetto_sis_op'
+
+## Serial Log (durata 20s @ 9600 baud)
+(inizio cattura tra 3s…)
+
+
+MicroKernel v3.0 - Creazione Processi Dinamici
+[SLAB] Inizializzati 6 buffer di 16 byte
+[INIT] Allocatore slab buffer
+[STACK_SLAB] Inizializzati 9 stack di 64 byte
+[STACK_SLAB] Bitmap liberi: 0xffff
+[INIT] Allocatore slab stack
+[INT] Timer1 inizializzato
+[INT] Watchdog inizializzato
+[INT] Interruzioni esterne inizializzate
+[STACK] Monitor inizializzato
+[PROF] Sistema inizializzato
+[INIT] Scheduler
+[INIT] Sottosistema thread
+[INIT] Gestione energeti
+[S] Sistema inattivoca
+[SEM] Init: 0
+[SEM] Init: 0
+[INIT] Sem=0
+[INIT] Creazione processi e thread...
+[PROC] Creato PID=1 prio=0
+[STACK_SLAB] Allocato stack #0 @0x29a (8 rimanenti)
+[PROC] P1: Aggiunto T0
+[S] Aggiunto T0 P
+[S] Preemption a T0 P2
+[CS] DBG: Prossimo T0 stack@0x02ba base@0x029a dimensione=64 byte
+[CS] Limiti stack: Base=0x029a FondoSicuro=0x027a Cima=0x02d9
+[CS] Passo a T02 mask=0x0
+[STACK_SLAB] Allocato stack #1 @0x2da (7 rimanenti)
+[S] Sistema inattivo
+[PROC] P1: Aggiunto T1
+[S] Preemption a T1 P1
+[CS] DBG: Prossimo T1 stack@0x02fa base@0x02da dimensione=64 byte
+[CS] Limiti stack: Base=0x02da FondoSicuro=0x02ba Cima=0x0319
+[CS] Passo a T1
+[CS] Salvato SP=0x0884
+[CS] Pronto T0
+[CS] Prima esecuzione T1
+[CS] Ripristinato SP=0x02fa
+[WDT] Tick watchdog
+[CS] DBG: Chiamata a thread_wrapper()
+[W] Pronto
+[SEM] Init: 0
+[SYS] Creata mail
+[S] Sistema inattivobox MID=0
+[W] Creata mailbox MID=0
+[SEM] T1 in attesa
+[SYS] Ricevuto msg da P0
+[W] Messaggio da P0 dati=0
+[SEM] Sveglia T1
+[S] Pronto T1
+[SEM] Sveglia T1 (prio 1)
+[S] Preemption a T1 P1
+[CS] DBG: Prossimo T1 stack@0x02fa base@0x02da dimensione=64 byte
+[CS] Limiti stack: Base=0x02da FondoSicuro=0x02ba Cima=0x0319
+[CS] ERRORE GRAVE: Thread T1 ha SP (0x0000) gravemente fuori dai limiti: [0x02ba-0x0319]
+[CS] CRITICO: Gestione errore grave stack per T1, passaggio a thread idle

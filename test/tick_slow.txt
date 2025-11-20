@@ -1,0 +1,281 @@
+# Test:        tick_slow
+# Modifiche:   TICK_MS=500 USA_TIMER1_TICK=1
+# Timestamp:   2025-05-21 12:29:32
+
+## Size & Memory Usage
+make: Entering directory '/home/boss/Documents/progetto_sis_op'
+avr-size --mcu=atmega328p -C firmware.elf
+AVR Memory Usage
+----------------
+Device: atmega328p
+
+Program:   15620 bytes (47.7% Full)
+(.text + .data + .bootloader)
+
+Data:       1065 bytes (52.0% Full)
+(.data + .bss + .noinit)
+
+
+Checking memory usage...
+BSS section size: 1024 bytes
+Data section size: 40 bytes
+Text section size: 15580 bytes
+Total RAM usage: 1064 bytes of 2048 bytes (ATmega328P)
+make: Leaving directory '/home/boss/Documents/progetto_sis_op'
+
+## Serial Log (durata 20s @ 9600 baud)
+(inizio cattura tra 3s…)
+
+
+MicroKernel v3.0 - Creazione Processi Dinamici
+[SLAB] Inizializzati 6 buffer di 16 byte
+[INIT] Allocatore slab buffer
+[STACK_SLAB] Inizializzati 9 stack di 64 byte
+[STACK_SLAB] Bitmap liberi: 0xffff
+[INIT] Allocatore slab stack
+[INT] Timer1 inizializzato
+[INT] Watchdog inizializzato
+[INT] Interruzioni esterne inizializzate
+[STACK] Monitor inizializzato
+[PROF] Sistema inizializzato
+[INIT] Scheduler
+[INIT] Sottosistema thread
+[INIT] Gestione energetica
+[SEM] Init: 0
+[SEM] Init: 0
+[INIT] Sem=0
+[INIT] Creazione processi e thread...
+[PROC] Creato PID=1 prio=0
+[STACK_SLAB] Allocato stack #0 @0x2c0 (8 rimanenti)
+[PROC] P1: Aggiunto T0
+[S] Aggiunto T0 P0 mask=0x1
+[STACK_SLA
+[S] Preemption a T0 P0
+[CS] DBG: Prossimo T0 stack@0x02e0 base@0x02c0 dimensione=64 byte
+[CS] Limiti stack: Base=0x02c0 FondoSicuro=0x02a0 Cima=0x02ff
+[CS] Passo a T0B] Allocato stack #1 @0x300 (7 rimanenti)
+[PROC] P1: Aggiunto T1
+[S] Aggiunto T1 P1 mask=0x2
+[STACK_SLAB] Allocato stack #2 @0x340 (6 rimanenti)
+[PROC] P1: Aggiunto T2
+[S] Aggiunto T2 P0 mask=0x6
+[STACK_SLAB] Allocato stack #3 @0x380 (5 rimanenti)
+[PROC] P1: Aggiunto T3
+[S] Aggiunto T3 P1 mask=0xe
+[PROC] Creato PID=2 prio=0
+[STACK_SLAB] Allocato stack #4 
+[WDT] Tick watchdog@0x3c0 (4 rimanenti)
+[PROC] P2: Aggiunto T4
+[S] Aggiunto T4 P1 mask=0x1e
+[STACK_SLAB] Allocato stack #5 @0x400 (3 rimanenti)
+[PROC] P2: Aggiunto T5
+[S] Aggiunto T5 P0 mask=0x3e
+[STACK_SLAB] Allocato stack #6 @0x440 (2 rimanenti)
+[PROC] P2: Aggiunto T6
+[S] Aggiunto T6 P0 mask=0x7e
+[STACK_SLAB] Allocato stack #7 @0x480 (1 rimanenti)
+[PROC] P2: Aggiunto T7
+[S] Aggiunto T7 P0 mask=0xfe
+[INIT] Thread idle: T7
+[INIT] Verifica stack thread...
+[VERIFICA] T0 stack@0x02c0-0x02ff SP=0x02e0
+[VERIFICA] T1 stack@0x0300-0x033f SP=0x0320
+[VERIFICA] T2 stack@0x0340-0x037f SP=0x0360
+[VERIFICA] T3 stack@0x0380-0x03bf SP=0x03a0
+[VERIFICA] T4 stack@0x03c0-0x03ff SP=0x03e0
+[VERIFICA] T5 stack@0x0400-0x043f SP=0x0420
+[VERIFICA] T6 stack@0x0440-0x047f SP=0x0460
+[VERIFICA] T7 stack@0x0480-0x04bf SP=0x04a0
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[AVVIO] Kernel con T0
+[WDT] Tick watchdog
+[S] Avvio thread T0
+[OS] Main in esecuzione
+[PROC] Nessun PID disponibile
+[PROC] Nessun PID disponibile
+[OS] Impossibile creare processo figlio: "
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato 1
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[SEM] Incrementato 2
+[OS] Sem++
+[OS] Tick
+[PROF] Report al tick 7
+  T0: 6 tick (85%), CS_in=1, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[WDT] Tick watchdog
+[OS] Tick
+[SEM] Incrementato 3
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato 4
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[PROF] Report al tick 10
+  T0: 2 tick (66%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[SEM] Incrementato 5
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[SEM] Incrementato 6
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato 7
+[OS] Sem++
+[OS] Tick
+[PROF] Report al tick 14
+  T0: 3 tick (75%), CS_in=0, CS_out=0
+  T1
+[WDT] Tick watchdog: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[OS] Tick
+[SEM] Incrementato 8
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[SEM] Incrementato 9
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[PROF] Report al tick 18
+  T0: 3 tick (75%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[SEM] Incrementato :
+[
+[WDT] Tick watchdogOS] Sem++
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato ;
+
+[STACK] Rapporto utilizzo:
+  T0: 34% usato (64 byte liberi)
+  T1: 34% usato (64 byte liberi)
+  T2: 34% usato (64 byte liberi)
+  T3: 34% usato (64 byte liberi)
+  T4: 34% usato (64 byte liberi)
+  T5: 34% usato (64 byte liberi)
+  T6: 34% usato (64 byte liberi)
+  T7: 34% usato (64 byte liberi)
+  Totale: 0% medio usato, 512 byte liberi
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[STACK_SLAB] Statistiche: 1/9 liberi (64 byte ciascuno)
+[STACK_SLAB] Bitmap corrente: 0xff00
+[WDT] Tick watchdog[OS] Sem++
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato <
+[OS] Sem++
+[OS] Tick
+[PROF] Report al tick 22
+  T0: 4 tick (100%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_o
+[WDT] Tick watchdogut=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[OS] Tick
+[SEM] Incrementato =
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato >
+[OS]
+[WDT] Tick watchdog Sem++
+[OS] Tick
+[OS] Tick
+[PROF] Report al tick 26
+  T0: 3 tick (75%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[SEM] Incrementato ?
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato @
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato A
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[PROF] Report al tick 29
+  T0: 3 tick (100%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[OS] Tick
+[SEM] Incrementato B
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato C
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[PROF] Report al tick 33
+  T0: 3 tic
+[WDT] Tick watchdogk (75%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[SEM] Incrementato D
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato E
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick

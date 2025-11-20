@@ -1,0 +1,234 @@
+# Test:        min_processi
+# Modifiche:   MAX_PROCESSI=1 MAX_THREADS_PER_PROC=1
+# Timestamp:   2025-05-21 12:22:03
+
+## Size & Memory Usage
+make: Entering directory '/home/boss/Documents/progetto_sis_op'
+avr-size --mcu=atmega328p -C firmware.elf
+AVR Memory Usage
+----------------
+Device: atmega328p
+
+Program:   15192 bytes (46.4% Full)
+(.text + .data + .bootloader)
+
+Data:        445 bytes (21.7% Full)
+(.data + .bss + .noinit)
+
+
+Checking memory usage...
+BSS section size: 406 bytes
+Data section size: 38 bytes
+Text section size: 15154 bytes
+Total RAM usage: 444 bytes of 2048 bytes (ATmega328P)
+make: Leaving directory '/home/boss/Documents/progetto_sis_op'
+
+## Serial Log (durata 20s @ 9600 baud)
+(inizio cattura tra 3s…)
+
+
+MicroKernel v3.0 - Creazione Processi Dinamici
+[SLAB] Inizializzati 6 buffer di 16 byte
+[INIT] Allocatore slab buffer
+[STACK_SLAB] Inizializzati 2 stack di 64 byte
+[STACK_SLAB] Bitmap liberi: 0x3
+[INIT] Allocatore slab stack
+[INT] Timer1 inizializzato
+[INT] Watchdog inizializzato
+[INT] Interruzioni esterne inizializzate
+[STACK] Monitor inizializzato
+[PROF] Sistema inizializzato
+[INIT] Scheduler
+[INIT] Sottosistema thread
+[INIT] Gestione energetica
+[SEM] Init: 0
+[SEM] Init: 0
+[INIT] Sem=0
+[INIT] Creazione processi e thread...
+[PROC] Creato PID=1 prio=0
+[STACK_SLAB] Allocato stack #0 @0x222 (1 rimanenti)
+[PROC] P1: Aggiunto T0
+[S] Aggiunto T0 P0 mask=0x1
+[INIT] Thread idle: T0
+[INIT] Verifica stack thread...
+[VERIFICA] T0 stack@0x0222-0x0261 SP=0x0242
+[
+[S] Preemption a T0 P0
+[CS] DBG: Prossimo T0 stack@0x0242 base@0x0222 dimensione=64 byte
+[CS] Limiti stack: Base=0x0222 FondoSicuro=0x0202 Cima=0x0261
+[CS] Passo a T0SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[AVVIO] Kernel con T0
+[S] Avvio thread T0
+[OS] Main in esecuzione
+[PROC] Nessun PID disponibile
+[PROC] Nessun PID disponibile
+[WDT] Tick watchdog
+[OS] Impossibile creare processo figlio: "
+[S] Sistema inattivo
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato 1
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[SEM] Incrementato 2
+[OS] Sem++
+[OS] Tick
+[PROF] Report al tick 12
+  T0: 9 tick (75%), CS_in=1, CS_out=0
+[OS] Tick
+[SEM] Incrementato 3
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[SEM] Incrementato 4
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[PRO
+[STACK] Rapporto utilizzo:
+  T0: 34% usato (64 byte liberi)
+  Totale: 0% medio usato, 64 byte liberi
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[STACK_SLAB] Statistiche: 1/2 liberi (64 byte ciascuno)
+[STACK_SLAB] Bitmap corrente: 0x2
+[WDT] Tick watchdogF] Report al tick 19
+  T0: 9 tick (128%), CS_in=0, CS_out=0
+[SEM] Incrementato 5
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato 6
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[SEM] Incrementato 7
+[OS] Sem++
+[OS] Tick
+[PROF] Report al tick 28
+  T0: 8 tick (88%), CS_in=0, CS_out=0
+[OS] Tick
+[SEM] Incrementato 8
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato 9
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[PROF] Report al tick 36
+  T0: 7 tick (87%), CS_in=0, CS_out=0
+[SEM] Incrementato :
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato ;
+[OS] Sem++
+[STACK] Rapporto utilizzo:
+  T0: 34% usato (64 byte liberi)
+  Totale: 0% medio usato, 64 byte liberi
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[STACK_SLAB] Statistiche: 1/2 liberi (64 byte ciascuno)
+[STACK_SLAB] Bitmap corrente: 0x2
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato <
+[OS] Sem++
+[OS] Tick
+[PROF] Report al tick 45
+  T0: 9 tick (100%), CS_in=0, CS_out=0
+[OS] Tick
+[SEM] Incrementato =
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato >
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[PROF] Report al tick 52
+  T0: 7 tick (100%), CS_in=0, CS_out=0
+[SEM] Incrementato ?
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato @
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[SEM] Incrementato A
+[OS] Sem++
+[STACK] Rapporto utilizzo:
+  T0: 34% usato (64 byte liberi)
+  Totale: 0% medio usato, 64 byte liberi
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[STACK_SLAB] Statistiche: 1/2 liberi (64 byte ciascuno)
+[STACK_SLAB] Bitmap corrente: 0x2
+[OS] Tick
+[PROF] Report al tick 61
+  T0: 8 tick (88%), CS_in=0, CS_out=0
+[WDT] Tick watchdog
+[OS] Tick
+[SEM] Incrementato B
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato C
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[PROF] Report al tick 69
+  T0: 7 tick (87%), CS_in=0, CS_out=0
+[SEM] Incrementato D
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato E
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Tick
+[SEM] Incrementato F
+[OS] Sem++
+[OS] Tick
+[PROF] Report al tick 76
+  T0: 7 tick (100%), CS_in=0, CS_out=0
+[OS] Tick
+[SEM] Incrementato G
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[STACK] Rapporto utilizzo:
+  T0: 34% usato (64 byte liberi)
+  Totale: 0% medio usato, 64 byte liberi
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[STACK_SLAB] Statistiche: 1/2 liberi (64 byte ciascuno)
+[STACK_SLAB] Bitmap corrente: 0x2
+[OS] Tick
+[SEM] Incrementato H
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Tick
+[PROF] Report al tick 85
+  T0: 8 tick (88%), CS_in=0, CS_out=0
+[SEM] Incrementato I
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[PROF] Report al tick 87
+  T0: 2 tick (100%), CS_in=0, CS_out=0
+[SEM] Incrementato J
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick

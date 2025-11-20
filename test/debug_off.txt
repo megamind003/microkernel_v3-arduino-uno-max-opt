@@ -1,0 +1,236 @@
+# Test:        debug_off
+# Modifiche:   DEBUG_ABILITATO=0
+# Timestamp:   2025-05-21 12:21:33
+
+## Size & Memory Usage
+make: Entering directory '/home/boss/Documents/progetto_sis_op'
+avr-size --mcu=atmega328p -C firmware.elf
+AVR Memory Usage
+----------------
+Device: atmega328p
+
+Program:    9994 bytes (30.5% Full)
+(.text + .data + .bootloader)
+
+Data:       1055 bytes (51.5% Full)
+(.data + .bss + .noinit)
+
+
+Checking memory usage...
+BSS section size: 1018 bytes
+Data section size: 36 bytes
+Text section size: 9958 bytes
+Total RAM usage: 1054 bytes of 2048 bytes (ATmega328P)
+make: Leaving directory '/home/boss/Documents/progetto_sis_op'
+
+## Serial Log (durata 20s @ 9600 baud)
+(inizio cattura tra 3s…)
+
+
+MicroKernel v3.0 - Creazione Processi Dinamici
+[SLAB] Inizializzati 6 buffer di 16 byte
+[INIT] Allocatore slab buffer
+[STACK_SLAB] Inizializzati 9 stack di 64 byte
+[STACK_SLAB] Bitmap liberi: 0xffff
+[INIT] Allocatore slab stack
+[INT] Timer1 inizializzato
+[INT] Watchdog inizializzato
+[INT] Interruzioni esterne inizializzate
+[PROF] Sistema inizializzato
+[INIT] Scheduler
+[INIT] Sottosistema thread
+[INIT] Gestione energetica
+[INIT] Sem=0
+[INIT] Creazione processi e thread...
+[INIT] Thread idle: T7
+[INIT] Verifica stack thread...
+[VERIFICA] T0 stack@0x02b6-0x02f5 SP=0x02d6
+[VERIFICA] T1 stack@0x02f6-0x0335 SP=0x0316
+[VERIFICA] T2 stack@0x0336-0x0375 SP=0x0356
+[VERIFICA] T3 stack@0x0376-0x03b5 SP=0x0396
+[VERIFICA] T4 stack@0x03b6-0x03f5 SP=0x03d6
+[VERIFICA] T5 stack@0x03f6-0x0435 SP=0x0416
+[VERIFICA] T6 stack@0x0436-0x0475 SP=0x0456
+[VERIFICA] T7 stack@0x0476-0x04b5 SP=0x0496
+[AVVIO] Kernel con T0
+[OS] Main in esecuzione
+[OS] Impossibile creare processo figlio: "
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[PROF] Report al tick 11
+  T0: 7 tick (63%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 2 tick (18%), CS_in=1, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[PROF] Report al tick 19
+  T0: 6 tick (75%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 ti
+[WDT] Tick watchdogck (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[PROF] Report al tick 28
+  T0: 7 tick (77%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[PROF] Report al tick 37
+  T0: 7 tick (77%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[PROF] Report al tick 45
+  T0: 7 tick (87%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_i
+[WDT] Tick watchdogn=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Tick
+[PROF] Report al tick 54
+  T0: 7 tick (77%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[OS] Sem++
+[WDT] Tick watchdog
+[OS] Tick
+[PROF] Report al tick 63
+  T0: 7 tick (77%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[PROF] Report al tick 71
+  T0: 7 tick (87%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 ti
+[WDT] Tick watchdogck (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[OS] Sem++
+[OS] Tick
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[PROF] Report al tick 80
+  T0: 7 tick (77%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%), CS_in=0, CS_out=0
+  T6: 0 tick (0%), CS_in=0, CS_out=0
+  T7: 0 tick (0%), CS_in=0, CS_out=0
+[OS] Tick
+[OS] Se
+[WDT] Tick watchdogm++
+[OS] Tick
+[OS] Tick
+[OS] Sem++
+[OS] Tick
+[WDT] Tick watchdog
+[OS] Tick
+[PROF] Report al tick 89
+  T0: 7 tick (77%), CS_in=0, CS_out=0
+  T1: 0 tick (0%), CS_in=0, CS_out=0
+  T2: 0 tick (0%), CS_in=0, CS_out=0
+  T3: 0 tick (0%), CS_in=0, CS_out=0
+  T4: 0 tick (0%), CS_in=0, CS_out=0
+  T5: 0 tick (0%)

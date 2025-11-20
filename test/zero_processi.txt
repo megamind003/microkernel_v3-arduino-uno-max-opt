@@ -1,0 +1,84 @@
+# Test:        zero_processi
+# Modifiche:   MAX_PROCESSI=0
+# Timestamp:   2025-05-21 12:28:01
+
+## Size & Memory Usage
+make: Entering directory '/home/boss/Documents/progetto_sis_op'
+avr-size --mcu=atmega328p -C firmware.elf
+AVR Memory Usage
+----------------
+Device: atmega328p
+
+Program:   10632 bytes (32.4% Full)
+(.text + .data + .bootloader)
+
+Data:        243 bytes (11.9% Full)
+(.data + .bss + .noinit)
+
+
+Checking memory usage...
+BSS section size: 220 bytes
+Data section size: 22 bytes
+Text section size: 10610 bytes
+Total RAM usage: 242 bytes of 2048 bytes (ATmega328P)
+make: Leaving directory '/home/boss/Documents/progetto_sis_op'
+
+## Serial Log (durata 20s @ 9600 baud)
+(inizio cattura tra 3s…)
+
+
+MicroKernel v3.0 - Creazione Processi Dinamici
+[RST:PWR]
+[SLAB] Inizializzati 6 buffer di 16 byte
+[INIT] Allocatore slab buffer
+[STACK_SLAB] Inizializzati 1 stack di 64 byte
+[STACK_SLAB] Bitmap liberi: 0x1
+[INIT] Allocatore slab stack
+[INT] Timer1 inizializzato
+[INT] Watchdog inizializzato
+[INT] Interruzioni esterne inizializzate
+[STACK] Monitor inizializzato
+[PROF] Sistema inizializzato
+[INIT] Scheduler
+[INIT] Sottosistema thread
+[INIT] Gestione energetica
+[SEM] Init: 0
+[SEM] Init: 0
+[INIT] Sem=0
+[INIT] Creazione processi e thread...
+[ERRORE] Nessun thread iniziale disponibile!
+[S] Sistema inattivo
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[STACK] Rapporto utilizzo:
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[STACK_SLAB] Statistiche: 1/1 liberi (64 byte ciascuno)
+[STACK_SLAB] Bitmap corrente: 0x1
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[STACK] Rapporto utilizzo:
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[STACK_SLAB] Statistiche: 1/1 liberi (64 byte ciascuno)
+[STACK_SLAB] Bitmap corrente: 0x1
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[PROF] Report al tick 50
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[STACK] Rapporto utilizzo:
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[STACK_SLAB] Statistiche: 1/1 liberi (64 byte ciascuno)
+[STACK_SLAB] Bitmap corrente: 0x1
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[WDT] Tick watchdog
+[STACK] Rapporto utilizzo:
+[SLAB] Statistiche: 6/6 liberi (16 byte ciascuno)
+[STACK_SLAB] Statistiche: 1/1 liberi (64 byte ciascuno)
+[STACK_SLAB] Bitmap corrente: 0x1
+[WDT] Tick watchdog
+[WDT] Tick watchdog
